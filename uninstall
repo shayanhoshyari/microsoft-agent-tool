@@ -1,0 +1,3 @@
+#!/bin/sh
+# Undo ./install: the LaunchAgents, the MCP registrations and the links it made. See ./install --help.
+exec "$(dirname "$0")/install" --uninstall "$@"
