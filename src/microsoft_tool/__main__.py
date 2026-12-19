@@ -17,6 +17,7 @@ RESPONSES = ["accept", "decline", "tentativelyAccept"]
 def build_parser() -> argparse.ArgumentParser:
     """The argument parser for every command; each subparser sets `run`, a function of the parsed args."""
     parser = argparse.ArgumentParser(
+        epilog="Agents: load the xv-microsoft skill first; it is the usage guide.",
         prog="microsoft-tool",
         description="Microsoft 365 through the Graph API: SharePoint/OneDrive files, Outlook mail and calendar,"
         " Teams meeting transcripts. Prints JSON; errors go to stderr with exit status 1.",

@@ -26,7 +26,6 @@ Do not widen what the tool can do without Shayan asking: no sending or changing 
 - `__main__.py` only parses arguments, calls the service modules and prints; behavior lives in the modules, which other code imports directly.
 - Tests use pytest's `tmp_path`, never real state: `conftest.py` points `MICROSOFT_TOOL_STATE_DIR` at a temp folder.
 - Each user-visible change bumps the version in `pyproject.toml` and adds a concise entry at the top of `CHANGELOG.md` (a test checks they match).
-- New work starts as a plan in `plans/NN-slug.md`, numbered after the last one in `plans/` or `plans/archive/`. Once done, it gets a short status line at the top and moves to `plans/archive/`, which search and `md-viewer` checks skip. Live files never link into `archive/`.
 
 ## Safe to publish
 
