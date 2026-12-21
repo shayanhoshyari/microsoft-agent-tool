@@ -32,7 +32,7 @@ folders of Claude Code, Codex and Antigravity. The tool runs from the clone, so 
 ## Commands
 
 `microsoft-tool --help` lists them and `microsoft-tool <command> --help` their flags; the
-[command table](src/DESIGN.md#commands) has them all.
+[command table](DESIGN.md#commands) has them all.
 
 | Service | Commands |
 |---|---|
@@ -68,4 +68,4 @@ See [AGENTS.md](AGENTS.md) for conventions.
 - [INSTALL.md](INSTALL.md) — Installation, app registration, uninstall
 - [HOW_IT_WORKS.md](HOW_IT_WORKS.md) — Architecture and auth
 - [CHANGELOG.md](CHANGELOG.md) — Release history
-- [src/DESIGN.md](src/DESIGN.md) — App design (source of truth)
+- [DESIGN.md](DESIGN.md) — App design (source of truth)

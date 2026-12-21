@@ -16,7 +16,7 @@ The package `microsoft_tool` holds one module per service (`sharepoint`, `outloo
 
 ### Running
 
-`bin/microsoft-tool` runs the CLI from the source tree with `uv run --quiet --frozen --no-dev --project <tool folder> microsoft-tool`, so edits are live and nothing is installed; the first run builds `.venv/`. Link it onto `PATH` to call it as `microsoft-tool`: `./install` links it and the skill, `./uninstall` removes them (xiaoverse's `tools/structure/install` links them for the whole repo). `python -m microsoft_tool` is the same CLI.
+`bin/microsoft-tool` runs the CLI from the source tree with `uv run --quiet --frozen --no-dev --project <tool folder> microsoft-tool`, so edits are live and nothing is installed; the first run builds `.venv/`. Link it onto `PATH` to call it as `microsoft-tool`: `./install` links it and the skill, `./uninstall` removes them (xiaoverse's `tools/structure/bin/repo-install` exposes the command and the skill through repository-local links). `python -m microsoft_tool` is the same CLI.
 
 ### Configuration
 

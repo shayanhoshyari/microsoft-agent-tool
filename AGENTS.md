@@ -1,12 +1,24 @@
-# Microsoft Tool development notes
+# Description
 
-`src/DESIGN.md` is the source of truth: change it first, then the code in `src/microsoft_tool/`, then `skills/xv-microsoft/SKILL.md` (what an agent needs to use the command) and the user docs (`README.md`, `INSTALL.md`, `HOW_IT_WORKS.md`), which follow the spec where they disagree. A purely internal change (refactor, bug fix) may be code-only.
+`microsoft-tool` reads Microsoft 365 data from the command line.
+
+# Boundaries
+
+- `DESIGN.md` specifies behavior.
+- `src/microsoft_tool/` contains the implementation.
+- `skills/xv-microsoft/SKILL.md` explains how to use the command.
+- `README.md`, `INSTALL.md` and `HOW_IT_WORKS.md` are for human readers.
+
+# Guidelines
+
+Update `DESIGN.md` first when the contract changes. A purely internal refactor or
+bug fix may be code-only.
 
 ## Commands
 
 ```bash
 make dev               # uv sync into .venv/, with dev tools
-make lint              # ruff fix + format, ty
+make lint              # Check lint, formatting and types without editing files.
 make test              # unit tests, offline
 make test-integration  # against Graph with a signed-in account; targets in integration.json
 make publish           # mirror to the public repo; Shayan runs this, never the agent
@@ -16,7 +28,7 @@ make publish           # mirror to the public repo; Shayan runs this, never the 
 
 ## Limits
 
-Do not widen what the tool can do without Shayan asking: no sending or changing mail, no new scopes, no Teams chat. The limits are in [src/DESIGN.md](src/DESIGN.md#limits), and `tests/test_cli.py` checks them.
+Do not widen what the tool can do without Shayan asking: no sending or changing mail, no new scopes, no Teams chat. The limits are in [DESIGN.md](DESIGN.md#limits), and `tests/test_cli.py` checks them.
 
 ## Conventions
 

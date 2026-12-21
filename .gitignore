@@ -3,3 +3,11 @@ __pycache__/
 .venv/
 .pytest_cache/
 .ruff_cache/
+
+# Generated guidance links and MCP configuration
+CLAUDE.md
+.agents/skills/
+.claude/skills
+.mcp.json
+.codex/config.toml
+.agents/mcp_config.json

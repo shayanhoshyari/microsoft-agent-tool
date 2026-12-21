@@ -1,6 +1,7 @@
 ---
 name: xv-microsoft
 description: Microsoft 365 for the user's work or school account through the `microsoft-tool` command - Outlook mail (read-only) and calendar, SharePoint and OneDrive files, and Teams meeting transcripts. Use this when a task touches work email, the Outlook or work calendar, a SharePoint or OneDrive file or link, files someone shared at work, or a Teams meeting recording or transcript.
+visibility: public
 ---
 
 # Microsoft 365

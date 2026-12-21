@@ -1,4 +1,4 @@
-"""CLI and module entry point: `microsoft-tool <command>`. See src/DESIGN.md#commands."""
+"""CLI and module entry point: `microsoft-tool <command>`. See DESIGN.md#commands."""
 
 import argparse
 import json

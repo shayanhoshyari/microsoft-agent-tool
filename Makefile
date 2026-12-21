@@ -15,9 +15,9 @@ test-integration: _check_uv
 	$(UV) run pytest -v -m integration
 
 lint: _check_uv
-	$(UV) run ruff check --fix .
-	$(UV) run ruff format .
-	$(UV) run ty check src/
+	$(UV) run --locked ruff check .
+	$(UV) run --locked ruff format --check .
+	$(UV) run --locked ty check src/ scripts/install.py
 
 # ── Private ───────────────────────────────────────────────────────────────
 
